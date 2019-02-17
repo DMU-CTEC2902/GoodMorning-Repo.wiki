@@ -1,6 +1,6 @@
 # **Welcome to the GoodMorning-Repo wiki!**
 
-### Project "The Film Review"
+### Project "The Film Review Website"
 
 ### Team Members and roles
 * AbdulAziz (System Analyst)
