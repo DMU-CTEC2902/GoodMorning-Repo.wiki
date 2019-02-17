@@ -8,7 +8,49 @@
 * Mohit (Developer)
 * Azeem (System Analyst)
 
-### Project Plan 
-
 ### The pages 
+
+#### 1. The main page 
+Login / Registration child page 
+The Movies lest 
+##### * Contain 
+Movies name and pictures.
+Sort by movies type.
+Sort by movies Review (Best/Worst).
+
+#### 2. The movie page 
+Movie pictures.
+Movie name.
+##### * Contain. 
+Movie information.
+User Review. 
+
+##### * Add.
+
+Comments. 
+User Review.
+
+#### 3. The Actors and Directors page.
+ Actors and Directors information.
+
+##### * Contain.
+user comments. 
+
+##### * Add.
+comments.
+
+
+
+#### 4. About us Page.
+The website information.
+
+##### * contain.
+ 
+The website description.
+The contact details.    
+
+
+
+
+
 
