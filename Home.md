@@ -11,6 +11,15 @@
 
 ### The plan 
 
+As a team, we discussed the system and divided it into three parts. First, we will start creating the system documentation following the project brief. Secondly, we will push the system documentation to the developers. Finally, we will build and test the system.
+
+
+### The system contain:
+The system will contain account registration, users login, films database, films pictures, Add films, delete films, Add comments, users review.   
+
+
+
+
 
 ### The pages 
 
