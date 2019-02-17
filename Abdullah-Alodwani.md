@@ -8,4 +8,4 @@
 * Create some the classes and Pushing some classes codes after the system analysing team create the classes diagram.
 * Give a hand for the analysts if they need help.
 
-As a team we will have the flexibility to help each other which mean the developers could be analysts to help the other member.
+As a team we will have the flexibility to help each other which mean the developers could be analysts.
