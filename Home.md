@@ -10,43 +10,59 @@
 
 ### The pages 
 
-#### 1. The main page 
-Login / Registration child page 
-The Movies lest 
-##### * Contain 
+#### 1. The main page. 
+
+Login / Registration child page. 
+
+The Movies lest.
+ 
+##### * contain: 
+
 Movies name and pictures.
+
 Sort by movies type.
+
 Sort by movies Review (Best/Worst).
 
-#### 2. The movie page 
+#### 2. The movie page. 
+
 Movie pictures.
+
 Movie name.
-##### * Contain. 
+##### * contain:
+
 Movie information.
+
 User Review. 
 
-##### * Add.
+##### *  Add:
 
 Comments. 
+
 User Review.
 
 #### 3. The Actors and Directors page.
+
  Actors and Directors information.
 
-##### * Contain.
+#####  * contain:
+
 user comments. 
 
-##### * Add.
+##### * Add:
+
 comments.
 
 
 
 #### 4. About us Page.
+
 The website information.
 
-##### * contain.
+##### * contain:
  
 The website description.
+
 The contact details.    
 
 
