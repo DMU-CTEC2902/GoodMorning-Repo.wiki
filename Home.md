@@ -27,7 +27,7 @@ The system will contain account registration, users login, films database, films
 
 Login / Registration child page. 
 
-The Movies lest.
+The Movies list.
  
 ##### * contain: 
 
