@@ -33,7 +33,7 @@ The Movies list.
 
 Movies name and pictures.
 
-Sort by movies type. (Movie category)
+Sort by movies type. (Movie categories)
 
 Sort by movies Review (Best/Worst).
 
